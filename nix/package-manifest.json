@@ -3,15 +3,15 @@
     "type": "github-release",
     "owner": "storytold",
     "repo": "deckcraft",
-    "version": "0.20.0",
-    "tag": "v0.20.0",
-    "archive": "deckcraft-0.20.0-linux-x86_64.tar.gz",
-    "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.tar.gz",
-    "hash": "sha256-O6J2y5lLWYqiDfw9MqqjmgJd7qxZrquixVwSCwfZIMg="
+    "version": "0.21.0",
+    "tag": "v0.21.0",
+    "archive": "deckcraft-0.21.0-linux-x86_64.tar.gz",
+    "url": "https://github.com/storytold/deckcraft/releases/download/v0.21.0/deckcraft-0.21.0-linux-x86_64.tar.gz",
+    "hash": "sha256-0qFoeJLWFKoi5ye5uQ1FnOVj/CcJx6P0dGLPcOFkpl4="
   },
   "package": {
     "repo": "deckcraft",
-    "version": "0.20.0"
+    "version": "0.21.0"
   },
   "binary": {
     "name": "deckcraft"
